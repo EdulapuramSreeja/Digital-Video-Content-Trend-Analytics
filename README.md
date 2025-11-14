@@ -1,0 +1,2 @@
+# Digital Video Content Trend Analytics
+This project focuses on analyzing trending digital video content using Python. It includes data cleaning, preprocessing, and detailed exploratory data analysis to understand view patterns, engagement levels, category performance, and creator influence.
